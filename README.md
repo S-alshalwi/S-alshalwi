@@ -1,9 +1,10 @@
 # Hi, I'm Saud Alshalwi 👋
 
-### Information Technology Graduate
+### Information Technology | Software & IT Solutions
+
 **Interested in Software Development, IT Solutions & Emerging Technologies**
 
-I'm an Information Technology graduate with an interest in programming, databases, computer networks, and modern technologies. I enjoy learning new skills, exploring technical solutions, and expanding my knowledge in the IT field.
+I'm interested in programming, databases, computer networks, and modern technologies. I enjoy learning new skills, exploring technical solutions, and expanding my knowledge across different areas of Information Technology.
 
 ---
 
